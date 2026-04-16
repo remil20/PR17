@@ -1,0 +1,27 @@
+{
+  "name": "PR17 Housing Theme",
+  "dataColors": [
+    "#1F4E78",
+    "#5B9BD5",
+    "#70AD47",
+    "#ED7D31",
+    "#A5A5A5",
+    "#FFC000"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F1F1F",
+  "tableAccent": "#1F4E78",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

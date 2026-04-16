@@ -1,0 +1,6 @@
+Total Records = COUNTROWS(Train_Cleaned)
+Average House Value = AVERAGE(Train_Cleaned[median_house_value])
+Average Income = AVERAGE(Train_Cleaned[median_income])
+Average Population = AVERAGE(Train_Cleaned[population])
+Max House Value = MAX(Train_Cleaned[median_house_value])
+Min House Value = MIN(Train_Cleaned[median_house_value])
